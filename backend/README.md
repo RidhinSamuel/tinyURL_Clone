@@ -16,7 +16,7 @@ uv sync
 uv run fastapi dev app/main.py
 ```
 
-The API documentation is then at http://127.0.0.1:8000/docs.
+The API documentation is then at <http://127.0.0.1:8000/docs>.
 
 ## Run the tests
 

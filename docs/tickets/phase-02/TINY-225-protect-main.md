@@ -84,11 +84,11 @@ The full routine is on the [board](../README.md#routine-for-each-ticket).
 
 1. Start from the latest `main`:
 
-```powershell
-git switch main
-git pull --ff-only
-git switch -c TINY-225-protect-main
-```
+   ```powershell
+   git switch main
+   git pull --ff-only
+   git switch -c TINY-225-protect-main
+   ```
 
 2. Work in small commits.
 3. Suggested commits:

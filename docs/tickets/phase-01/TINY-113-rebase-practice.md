@@ -82,12 +82,12 @@ The full routine is on the [board](../README.md#routine-for-each-ticket).
 
 1. Update `main`, then create both branches from it:
 
-```powershell
-git switch main
-git pull --ff-only
-git branch TINY-113-rebase-practice-a
-git branch TINY-113-rebase-practice-b
-```
+   ```powershell
+   git switch main
+   git pull --ff-only
+   git branch TINY-113-rebase-practice-a
+   git branch TINY-113-rebase-practice-b
+   ```
 
 2. Commit and push on each branch, and open both pull requests.
 3. Suggested commits:

@@ -84,11 +84,11 @@ The full routine is on the [board](../README.md#routine-for-each-ticket).
 
 1. Start from the latest `main`:
 
-```powershell
-git switch main
-git pull --ff-only
-git switch -c TINY-151-phase-1-demo
-```
+   ```powershell
+   git switch main
+   git pull --ff-only
+   git switch -c TINY-151-phase-1-demo
+   ```
 
 2. Work in small commits.
 3. Suggested commits:

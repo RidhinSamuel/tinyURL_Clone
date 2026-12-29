@@ -40,10 +40,10 @@ Cards for phases 1 and 2. The full tickets are in [docs/tickets](../docs/tickets
 
 ## In Progress
 
-- [tiny-111-repository-python-3-13-and-the-first-test](tasks/tiny-111-repository-python-3-13-and-the-first-test.md)
-
 ## Blocked
 
 ## In Review
 
 ## Done
+
+- [tiny-111-repository-python-3-13-and-the-first-test](tasks/tiny-111-repository-python-3-13-and-the-first-test.md)
