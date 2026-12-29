@@ -10,8 +10,8 @@ This folder is the project's board. Each ticket is a Markdown file, so the plan 
 ## Board: phases 1 and 2
 
 | ID | Title | Story | Estimate | Depends on | Status |
-|---|---|---|---|---|---|
-| [TINY-111](phase-01/TINY-111-project-setup.md) | Repository, Python 3.13 and the first test | TINY-110 Project foundation | 2 | None | To Do |
+| --- | --- | --- | --- | --- | --- |
+| [TINY-111](phase-01/TINY-111-project-setup.md) | Repository, Python 3.13 and the first test | TINY-110 Project foundation | 2 | None | Completed |
 | [TINY-112](phase-01/TINY-112-github-and-first-pr.md) | GitHub repository and first pull request | TINY-110 Project foundation | 1 | TINY-111 | To Do |
 | [TINY-113](phase-01/TINY-113-rebase-practice.md) | Practise a rebase conflict (optional) | TINY-110 Project foundation | 1 | TINY-112 | To Do |
 | [TINY-121](phase-01/TINY-121-base62-encoder.md) | Base62 encoder | TINY-120 Safe input and unique codes | 2 | TINY-112 | To Do |

@@ -95,11 +95,11 @@ The full routine is on the [board](../README.md#routine-for-each-ticket).
 
 1. Start from the latest `main`:
 
-```powershell
-git switch main
-git pull --ff-only
-git switch -c TINY-223-ci-lint-and-test
-```
+   ```powershell
+   git switch main
+   git pull --ff-only
+   git switch -c TINY-223-ci-lint-and-test
+   ```
 
 2. Work in small commits.
 3. Suggested commits:

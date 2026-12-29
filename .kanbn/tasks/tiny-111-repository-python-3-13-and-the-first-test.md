@@ -1,10 +1,11 @@
 ---
+created: 2026-12-28T17:54:05.652Z
+updated: 2026-12-28T18:47:42.153Z
 tags:
   - phase-1
   - '2 points'
-created: 2026-12-28T17:54:05.652Z
-updated: 2026-12-28T18:08:13.273Z
 started: 2026-12-28T18:08:13.273Z
+completed: 2026-12-28T18:47:42.153Z
 ---
 
 # TINY-111: Repository, Python 3.13 and the first test
@@ -27,4 +28,9 @@ Create the Git repository, install Python 3.13 through uv, and set up a backend 
   date: 2026-12-28T18:08:13.273Z
   fromColumn: To Do
   toColumn: In Progress
+  author: RidhinSamuel
+- type: moved
+  date: 2026-12-28T18:47:42.153Z
+  fromColumn: In Progress
+  toColumn: Done
   author: RidhinSamuel

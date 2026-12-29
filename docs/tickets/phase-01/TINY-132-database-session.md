@@ -98,11 +98,11 @@ The full routine is on the [board](../README.md#routine-for-each-ticket).
 
 1. Start from the latest `main`:
 
-```powershell
-git switch main
-git pull --ff-only
-git switch -c TINY-132-database-session
-```
+   ```powershell
+   git switch main
+   git pull --ff-only
+   git switch -c TINY-132-database-session
+   ```
 
 2. Work in small commits.
 3. Suggested commits:
