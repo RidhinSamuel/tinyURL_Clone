@@ -18,8 +18,6 @@ Cards for phases 1 and 2. The full tickets are in [docs/tickets](../docs/tickets
 ## To Do
 
 - [tiny-113-practise-a-rebase-conflict-optional](tasks/tiny-113-practise-a-rebase-conflict-optional.md)
-- [tiny-121-base62-encoder](tasks/tiny-121-base62-encoder.md)
-- [tiny-122-target-url-validation](tasks/tiny-122-target-url-validation.md)
 - [tiny-131-settings-from-environment-variables](tasks/tiny-131-settings-from-environment-variables.md)
 - [tiny-132-postgre-sql-container-and-database-session](tasks/tiny-132-postgre-sql-container-and-database-session.md)
 - [tiny-133-link-model-and-table-creation](tasks/tiny-133-link-model-and-table-creation.md)
@@ -39,6 +37,8 @@ Cards for phases 1 and 2. The full tickets are in [docs/tickets](../docs/tickets
 
 ## In Progress
 
+- [tiny-122-target-url-validation](tasks/tiny-122-target-url-validation.md)
+
 ## Blocked
 
 ## In Review
@@ -47,3 +47,4 @@ Cards for phases 1 and 2. The full tickets are in [docs/tickets](../docs/tickets
 
 - [tiny-111-repository-python-3-13-and-the-first-test](tasks/tiny-111-repository-python-3-13-and-the-first-test.md)
 - [tiny-112-git-hub-repository-and-first-pull-request](tasks/tiny-112-git-hub-repository-and-first-pull-request.md)
+- [tiny-121-base62-encoder](tasks/tiny-121-base62-encoder.md)

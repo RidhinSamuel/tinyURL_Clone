@@ -34,7 +34,7 @@ A shortener sends visitors wherever a stored link points. Without checks, a link
 
 ## Interface contract
 
-File: `backend/app/url_validation.py`
+File: `backend/app/services/url_validation.py`
 
 | Name | Signature | Behaviour |
 |---|---|---|

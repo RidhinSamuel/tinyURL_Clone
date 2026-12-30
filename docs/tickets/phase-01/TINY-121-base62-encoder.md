@@ -10,7 +10,7 @@
 | **Estimate** | 2 points |
 | **Depends on** | [TINY-112](TINY-112-github-and-first-pr.md) |
 | **Branch** | `TINY-121-base62-encoder` |
-| **Status** | To Do |
+| **Status** | Completed |
 
 ## Summary
 

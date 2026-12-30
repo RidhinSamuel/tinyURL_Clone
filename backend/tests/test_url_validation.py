@@ -2,7 +2,7 @@
 
 import pytest
 
-from app.url_validation import InvalidTargetUrl, validate_target_url
+from app.services.url_validation import InvalidTargetUrl, validate_target_url
 
 BASE_URL = "https://tiny.example"
 

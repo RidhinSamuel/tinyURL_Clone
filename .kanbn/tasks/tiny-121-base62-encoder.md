@@ -1,8 +1,10 @@
 ---
+created: 2026-12-28T17:54:05.759Z
+updated: 2026-12-30T20:32:00.359Z
 tags:
   - phase-1
   - '2 points'
-created: 2026-12-28T17:54:05.759Z
+completed: 2026-12-30T20:31:57.738Z
 ---
 
 # TINY-121: Base62 encoder
@@ -24,4 +26,9 @@ Write a small class that turns a non-negative whole number into Base62 text. Lat
   column: To Do
   fromProgress: 0
   toProgress: 0
+  author: RidhinSamuel
+- type: moved
+  date: 2026-12-30T20:31:57.738Z
+  fromColumn: To Do
+  toColumn: Done
   author: RidhinSamuel
