@@ -9,10 +9,10 @@ from datetime import datetime
 
 import httpx
 import pytest
-from app.base62 import Base62Encoder
-from app.config import get_settings
-from app.models import Link
-from sqlalchemy import func, select
+from app.base62 import Base62Encoder  # type: ignore
+from app.config import get_settings  # type: ignore
+from app.models import Link  #type: ignore
+from sqlalchemy import func, select  #type:ignore
 
 LINKS = "/api/v1/links"
 TARGET = "https://example.com/some/long/path?x=1"
@@ -157,10 +157,11 @@ async def test_ten_requests_at_the_same_time_get_different_codes(client):
     # With return_exceptions, all requests finish even if one of them fails.
     results = await asyncio.gather(*requests, return_exceptions=True)
 
-    errors = [result for result in results if isinstance(result, Exception)]
+    errors = [result for result in results if isinstance(result, BaseException)]
     assert errors == []
-    assert [response.status_code for response in results] == [201] * 10
-    assert len({response.json()["code"] for response in results}) == 10
+    responses = [result for result in results if isinstance(result, httpx.Response)]
+    assert [response.status_code for response in responses] == [201] * 10
+    assert len({response.json()["code"] for response in responses}) == 10
 
 
 @pytest.mark.asyncio
