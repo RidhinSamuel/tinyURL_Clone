@@ -9,11 +9,10 @@ from datetime import datetime
 
 import httpx
 import pytest
-from sqlalchemy import func, select
-
 from app.base62 import Base62Encoder
 from app.config import get_settings
 from app.models import Link
+from sqlalchemy import func, select
 
 LINKS = "/api/v1/links"
 TARGET = "https://example.com/some/long/path?x=1"

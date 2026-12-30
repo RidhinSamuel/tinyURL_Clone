@@ -3,8 +3,7 @@
 import string
 
 import pytest
-
-from app.base62 import Base62Encoder
+from app.services.base62 import Base62Encoder
 
 
 def test_zero_is_not_an_empty_string():
