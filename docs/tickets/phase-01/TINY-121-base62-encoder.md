@@ -34,7 +34,7 @@ This is the heart of the shortener, and it is pure logic: no database, no networ
 
 ## Interface contract
 
-File: `backend/app/base62.py`
+File: `backend/app/services/base62.py`
 
 | Name | Signature | Behaviour |
 |---|---|---|

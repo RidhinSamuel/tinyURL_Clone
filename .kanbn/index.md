@@ -17,7 +17,6 @@ Cards for phases 1 and 2. The full tickets are in [docs/tickets](../docs/tickets
 
 ## To Do
 
-- [tiny-112-git-hub-repository-and-first-pull-request](tasks/tiny-112-git-hub-repository-and-first-pull-request.md)
 - [tiny-113-practise-a-rebase-conflict-optional](tasks/tiny-113-practise-a-rebase-conflict-optional.md)
 - [tiny-121-base62-encoder](tasks/tiny-121-base62-encoder.md)
 - [tiny-122-target-url-validation](tasks/tiny-122-target-url-validation.md)
@@ -47,3 +46,4 @@ Cards for phases 1 and 2. The full tickets are in [docs/tickets](../docs/tickets
 ## Done
 
 - [tiny-111-repository-python-3-13-and-the-first-test](tasks/tiny-111-repository-python-3-13-and-the-first-test.md)
+- [tiny-112-git-hub-repository-and-first-pull-request](tasks/tiny-112-git-hub-repository-and-first-pull-request.md)

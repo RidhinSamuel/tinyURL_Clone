@@ -1,8 +1,10 @@
 ---
+created: 2026-12-28T17:54:05.711Z
+updated: 2026-12-29T03:54:39.881Z
 tags:
   - phase-1
   - '1 point'
-created: 2026-12-28T17:54:05.711Z
+completed: 2026-12-29T03:54:39.881Z
 ---
 
 # TINY-112: GitHub repository and first pull request
@@ -24,4 +26,9 @@ Put the repository on GitHub and take one small change, a root `README.md`, thro
   column: To Do
   fromProgress: 0
   toProgress: 0
+  author: RidhinSamuel
+- type: moved
+  date: 2026-12-29T03:54:39.881Z
+  fromColumn: To Do
+  toColumn: Done
   author: RidhinSamuel
