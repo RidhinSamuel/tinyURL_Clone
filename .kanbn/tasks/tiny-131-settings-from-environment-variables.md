@@ -1,8 +1,10 @@
 ---
+created: 2026-12-28T17:54:05.809Z
+updated: 2026-12-31T15:37:09.548Z
 tags:
   - phase-1
   - '2 points'
-created: 2026-12-28T17:54:05.809Z
+started: 2026-12-31T15:37:09.548Z
 ---
 
 # TINY-131: Settings from environment variables
@@ -24,4 +26,9 @@ Read the application's configuration from environment variables through one type
   column: To Do
   fromProgress: 0
   toProgress: 0
+  author: RidhinSamuel
+- type: moved
+  date: 2026-12-31T15:37:09.548Z
+  fromColumn: To Do
+  toColumn: In Progress
   author: RidhinSamuel

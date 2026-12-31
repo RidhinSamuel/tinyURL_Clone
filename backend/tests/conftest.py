@@ -40,7 +40,7 @@ def fresh_settings(monkeypatch):
     get_settings remembers its first result. Without cache_clear(), the settings
     of one test would still be there in the next test.
     """
-    from app.config import get_settings
+    from app.config.config import get_settings
 
     # monkeypatch puts the original variables back after the test.
     monkeypatch.delenv("DATABASE_URL", raising=False)

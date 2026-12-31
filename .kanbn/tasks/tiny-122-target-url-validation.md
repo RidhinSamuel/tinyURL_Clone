@@ -1,10 +1,11 @@
 ---
 created: 2026-12-28T17:54:05.782Z
-updated: 2026-12-30T20:34:32.931Z
+updated: 2026-12-31T13:34:46.613Z
 tags:
   - phase-1
   - '3 points'
 started: 2026-12-30T20:34:32.931Z
+completed: 2026-12-31T13:34:46.350Z
 ---
 
 # TINY-122: Target URL validation
@@ -31,4 +32,9 @@ Write one function that accepts a target URL or refuses it with a clear error. T
   date: 2026-12-30T20:34:32.931Z
   fromColumn: To Do
   toColumn: In Progress
+  author: RidhinSamuel
+- type: moved
+  date: 2026-12-31T13:34:46.350Z
+  fromColumn: In Progress
+  toColumn: Done
   author: RidhinSamuel

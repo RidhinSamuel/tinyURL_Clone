@@ -9,7 +9,7 @@ No test connects to a database. The addresses below are only text.
 import pytest
 from pydantic import ValidationError
 
-from app.config import Settings, get_settings
+from app.config.config import Settings, get_settings
 
 EXAMPLE_URL = "postgresql+asyncpg://USER:PASSWORD@localhost:5432/tinyurl"
 OTHER_URL = "postgresql+asyncpg://USER:PASSWORD@localhost:5432/other"
@@ -75,7 +75,7 @@ def test_get_settings_reads_again_after_cache_clear(monkeypatch):
     assert get_settings().database_url == OTHER_URL
 
 
-@pytest.mark.parametrize("module", ["app.config", "app.main"])
+@pytest.mark.parametrize("module", ["app.config.config", "app.main"])
 def test_import_works_without_database_url(run_in_new_python, module):
     """AC6"""
     result = run_in_new_python(f"import {module}")
