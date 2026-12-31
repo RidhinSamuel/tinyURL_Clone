@@ -10,4 +10,4 @@ class Settings(BaseSettings):
     base_url:str = Field(default="http://localhost:8000")
 @lru_cache
 def get_settings() -> Settings:
-    return Settings()
+    return Settings() # type: ignore

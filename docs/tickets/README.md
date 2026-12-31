@@ -12,11 +12,11 @@ This folder is the project's board. Each ticket is a Markdown file, so the plan 
 | ID | Title | Story | Estimate | Depends on | Status |
 | --- | --- | --- | --- | --- | --- |
 | [TINY-111](phase-01/TINY-111-project-setup.md) | Repository, Python 3.13 and the first test | TINY-110 Project foundation | 2 | None | Completed |
-| [TINY-112](phase-01/TINY-112-github-and-first-pr.md) | GitHub repository and first pull request | TINY-110 Project foundation | 1 | TINY-111 | To Do |
+| [TINY-112](phase-01/TINY-112-github-and-first-pr.md) | GitHub repository and first pull request | TINY-110 Project foundation | 1 | TINY-111 | Completed |
 | [TINY-113](phase-01/TINY-113-rebase-practice.md) | Practise a rebase conflict (optional) | TINY-110 Project foundation | 1 | TINY-112 | To Do |
-| [TINY-121](phase-01/TINY-121-base62-encoder.md) | Base62 encoder | TINY-120 Safe input and unique codes | 2 | TINY-112 | To Do |
-| [TINY-122](phase-01/TINY-122-url-validation.md) | Target URL validation | TINY-120 Safe input and unique codes | 3 | TINY-112 | To Do |
-| [TINY-131](phase-01/TINY-131-settings.md) | Settings from environment variables | TINY-130 Storage | 2 | TINY-112 | To Do |
+| [TINY-121](phase-01/TINY-121-base62-encoder.md) | Base62 encoder | TINY-120 Safe input and unique codes | 2 | TINY-112 | Completed |
+| [TINY-122](phase-01/TINY-122-url-validation.md) | Target URL validation | TINY-120 Safe input and unique codes | 3 | TINY-112 | Completed |
+| [TINY-131](phase-01/TINY-131-settings.md) | Settings from environment variables | TINY-130 Storage | 2 | TINY-112 | Completed |
 | [TINY-132](phase-01/TINY-132-database-session.md) | PostgreSQL container and database session | TINY-130 Storage | 3 | TINY-131 | To Do |
 | [TINY-133](phase-01/TINY-133-link-model.md) | Link model and table creation | TINY-130 Storage | 3 | TINY-132 | To Do |
 | [TINY-141](phase-01/TINY-141-create-link.md) | Create a link | TINY-140 Shorten and redirect | 5 | TINY-121, TINY-122, TINY-133 | To Do |

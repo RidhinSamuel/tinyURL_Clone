@@ -10,7 +10,7 @@
 | **Estimate** | 3 points |
 | **Depends on** | [TINY-112](TINY-112-github-and-first-pr.md) |
 | **Branch** | `TINY-122-url-validation` |
-| **Status** | To Do |
+| **Status** | Completed |
 
 ## Summary
 

@@ -10,7 +10,7 @@
 | **Estimate** | 1 point |
 | **Depends on** | [TINY-111](TINY-111-project-setup.md) |
 | **Branch** | `TINY-112-github-and-first-pr` |
-| **Status** | To Do |
+| **Status** | Completed |
 
 ## Summary
 

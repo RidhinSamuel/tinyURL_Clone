@@ -10,7 +10,7 @@
 | **Estimate** | 2 points |
 | **Depends on** | None |
 | **Branch** | `TINY-111-project-setup` |
-| **Status** | To Do |
+| **Status** | Completed |
 
 ## Summary
 

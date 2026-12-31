@@ -36,8 +36,6 @@ Cards for phases 1 and 2. The full tickets are in [docs/tickets](../docs/tickets
 
 ## In Progress
 
-- [tiny-131-settings-from-environment-variables](tasks/tiny-131-settings-from-environment-variables.md)
-
 ## Blocked
 
 ## In Review
@@ -48,3 +46,4 @@ Cards for phases 1 and 2. The full tickets are in [docs/tickets](../docs/tickets
 - [tiny-112-git-hub-repository-and-first-pull-request](tasks/tiny-112-git-hub-repository-and-first-pull-request.md)
 - [tiny-121-base62-encoder](tasks/tiny-121-base62-encoder.md)
 - [tiny-122-target-url-validation](tasks/tiny-122-target-url-validation.md)
+- [tiny-131-settings-from-environment-variables](tasks/tiny-131-settings-from-environment-variables.md)
