@@ -34,7 +34,7 @@ The database address differs between your laptop, the tests, containers and CI. 
 
 ## Interface contract
 
-File: `backend/app/config.py`
+File: `backend/app/config/config.py`
 
 | Name | Signature | Behaviour |
 |---|---|---|
@@ -57,7 +57,7 @@ Endpoints will ask for settings through a FastAPI dependency on `get_settings`, 
 - **AC3.** Given `BASE_URL` is not set, when `Settings()` is created, then `base_url` is `http://localhost:8000`.
 - **AC4.** Given `BASE_URL` is `https://tiny.example`, when `Settings()` is created, then `base_url` is that value.
 - **AC5.** Given `get_settings` was called once, when it is called again, then it returns the same object. After `get_settings.cache_clear()` and a changed variable, it returns the new value.
-- **AC6.** Given `DATABASE_URL` is not set, when `app.config` and `app.main` are imported, then no error occurs.
+- **AC6.** Given `DATABASE_URL` is not set, when `app.config.config` and `app.main` are imported, then no error occurs.
 - **AC7.** Given `DATABASE_URL` is not set and the current folder has a `.env` file that defines it, when `Settings()` is created, then `ValidationError` is still raised.
 
 ## Tests

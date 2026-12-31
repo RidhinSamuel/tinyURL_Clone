@@ -10,7 +10,7 @@ from datetime import datetime
 import httpx
 import pytest
 from app.base62 import Base62Encoder  # type: ignore
-from app.config import get_settings  # type: ignore
+from app.config.config import get_settings  # type: ignore
 from app.models import Link  #type: ignore
 from sqlalchemy import func, select  #type:ignore
 
